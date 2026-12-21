@@ -89,6 +89,21 @@ build.sh / download-models.sh
 Starter issues are written up in [docs/ISSUES.md](docs/ISSUES.md).
 Contribution rules: [CONTRIBUTING.md](CONTRIBUTING.md).
 
+### Help wanted — open issues
+
+- [#1 QNN execution-provider module (Qualcomm NPU)](https://github.com/R1997h1a17/roro-ondevice-anime/issues/1)
+- [#2 Make NCNN int8 UNet coherent](https://github.com/R1997h1a17/roro-ondevice-anime/issues/2)
+- [#3 Benchmarks on other Snapdragon / Adreno tiers](https://github.com/R1997h1a17/roro-ondevice-anime/issues/3)
+- [#4 RIFE frame interpolation on Adreno GPU](https://github.com/R1997h1a17/roro-ondevice-anime/issues/4)
+- [#5 Real-ESRGAN upscale on Adreno GPU](https://github.com/R1997h1a17/roro-ondevice-anime/issues/5)
+- [#6 Prove a full coherent tiny-sd frame on-device](https://github.com/R1997h1a17/roro-ondevice-anime/issues/6)
+- [#7 Keyframe → animation handoff](https://github.com/R1997h1a17/roro-ondevice-anime/issues/7)
+- [#8 Gradle build](https://github.com/R1997h1a17/roro-ondevice-anime/issues/8)
+
+Keywords: on-device AI, Android, Stable Diffusion, tiny-sd, NCNN, Vulkan,
+ONNX Runtime, Snapdragon, Adreno, QNN, NPU, AnimeGAN, image generation,
+mobile inference, edge AI.
+
 ## Licence
 
 Code: **Apache-2.0** ([LICENSE](LICENSE), [NOTICE](NOTICE)).
