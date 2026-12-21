@@ -1,0 +1,43 @@
+# Build outputs & downloaded dependencies
+build/
+.deps/
+dist/
+*.apk
+*.aab
+
+# Signing — never commit
+*.keystore
+*.jks
+*.keystore.pass
+*.pass
+keystore.properties
+local.properties
+
+# Model weights — fetched by download-models.sh, never committed
+models/
+convert/
+*.onnx
+*.ncnn.bin
+*.ncnn.param
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.f16
+*.aar
+*.so
+*.a
+
+# Private indexes / asset libraries — sample index only is public
+drive_library_index.json
+*_library_index.json
+!app/src/main/assets/sample_library_index.json
+assets-private/
+private/
+
+# Misc
+.gradle/
+.idea/
+*.iml
+.DS_Store
+__pycache__/

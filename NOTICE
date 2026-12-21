@@ -1,0 +1,27 @@
+Roro Merge — on-device anime generation for Snapdragon / Adreno
+Copyright 2026 The Roro Merge contributors
+
+This product includes software developed as part of the Roro Merge
+open-source core, licensed under the Apache License, Version 2.0.
+
+Third-party components (fetched at build/model-download time, NOT
+redistributed in this repository):
+
+- ONNX Runtime (Microsoft) — MIT License.
+  https://github.com/microsoft/onnxruntime
+- NCNN (Tencent) — BSD 3-Clause License.
+  https://github.com/Tencent/ncnn
+- AnimeGANv2 PyTorch implementation & weights (bryandlee) — MIT License.
+  https://github.com/bryandlee/animegan2-pytorch
+
+Model weights that users obtain themselves (not distributed here):
+
+- tiny-sd (Segmind) — CreativeML Open RAIL-M License, including its
+  use-based restrictions (Attachment A), which must be passed on when
+  sharing or hosting the model or derivatives.
+  https://huggingface.co/segmind/tiny-sd
+- Stable Diffusion 1.5 — CreativeML Open RAIL-M License, same terms.
+  https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5
+
+Qualcomm QNN SDK is proprietary (free to use, not redistributable) and is
+not included; any QNN module must be obtained by the user from Qualcomm.

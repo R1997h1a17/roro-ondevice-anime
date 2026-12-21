@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "note": "Public sample index. Replace with your own licensed asset library; never commit a private index.",
+  "assets": [
+    {
+      "id": "sky-sample",
+      "file": "sample/sky_sample.png",
+      "type": "background",
+      "license": "CC0-1.0",
+      "source": "procedural, generated for this project"
+    },
+    {
+      "id": "character-sample",
+      "file": "sample/character_sample.png",
+      "type": "character",
+      "license": "CC0-1.0",
+      "source": "procedural, generated for this project"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.roro.merge">
+    <uses-feature android:glEsVersion="0x00030000" android:required="false" />
+    <!-- INTERNET is required by Android for ANY socket, even the 127.0.0.1
+         loopback model-import server. It binds loopback only; the app makes
+         no external network requests. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:label="Roro Merge" android:icon="@drawable/ic_launcher"
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:supportsRtl="true" android:allowBackup="false">
+        <activity android:name=".MainActivity" android:exported="true" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".GenActivity" android:exported="false" android:screenOrientation="portrait" />
+    </application>
+</manifest>
